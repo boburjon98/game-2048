@@ -1,4 +1,6 @@
-# game-2048
+﻿# game-2048
+
+**[Live demo](https://boburjon98.github.io/game-2048/)** · Play 2048
 
 Browser 2048 clone with arrow keys / WASD.
 
